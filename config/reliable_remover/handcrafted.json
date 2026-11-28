@@ -1,0 +1,16 @@
+{
+  "action": "remove",
+  "mod": [
+    "handcrafted"
+  ],
+  "not": {
+    "items": [
+      "handcrafted:hammer",
+      "handcrafted:fancy_painting"
+    ],
+    "tags": [
+      "handcrafted:sheets",
+      "handcrafted:cushions"
+    ]
+  }
+}
