@@ -1,0 +1,277 @@
+[
+  {
+    "type": "tfc:damage_inputs_shapeless_crafting",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "tfc:wool_yarn"
+        },
+        {
+          "tag": "tfc:high_quality_cloth"
+        },
+        {
+          "tag": "tfc:knives"
+        }
+      ],
+      "result": {
+        "item": "railways:white_conductor_cap"
+      }
+    }
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:yellow_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:yellow_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:gray_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:gray_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:light_gray_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:light_gray_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:cyan_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:cyan_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:purple_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:purple_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:blue_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:blue_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:brown_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:brown_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:green_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:green_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:red_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:red_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:black_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:black_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:pink_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:pink_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:light_blue_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:light_blue_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:lime_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:lime_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:magenta_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:magenta_conductor_cap"
+    },
+    "duration": 1000
+  },
+
+  {
+    "type": "tfc:barrel_sealed",
+    "input_item": {
+      "ingredient": {
+        "item": "railways:white_conductor_cap"
+      }
+    },
+    "input_fluid": {
+      "ingredient": "tfc:orange_dye",
+      "amount": 25
+    },
+    "output_item": {
+      "item": "railways:orange_conductor_cap"
+    },
+    "duration": 1000
+  }
+]

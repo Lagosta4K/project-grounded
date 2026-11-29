@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ADA",
+    "CBC",
+    "FEF"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:rods"
+    },
+    "B": {
+      "item": "create:contraption_controls"
+    },
+    "C": {
+      "item": "forge:andesite_casing"
+    },
+    "D": {
+      "tag": "forge:sheets/cast_iron"
+    },
+    "E": {
+      "item": "create:cogwheel"
+    },
+    "F": {
+      "item": "railways:small_buffer"
+    }
+  },
+  "result": {
+    "item": "railways:handcar"
+  }
+}

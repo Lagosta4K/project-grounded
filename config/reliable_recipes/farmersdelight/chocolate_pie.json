@@ -1,0 +1,43 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "farmersdelight:pie_crust"
+  },
+  "cookingtime": 1200,
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "firmalife:chocolate_blends"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "firmalife:chocolate_blends"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "firmalife:chocolate_blends"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "survivorsdelight:cheese_for_cheesecake"
+      }
+    },
+    {
+      "tag": "tfc:sweetener"
+    },
+	{
+      "tag": "tfc:sweetener"
+    }
+  ],
+  "result": {
+    "item": "farmersdelight:chocolate_pie"
+  }
+}

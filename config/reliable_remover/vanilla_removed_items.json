@@ -12,7 +12,7 @@
       "minecraft:candles",
       "minecraft:banners",
       "minecraft:bamboo_blocks",
-      "minecraft:mushroom",
+      "forge:mushrooms",
       "minecraft:wool_carpets",
       "minecraft:painting",
       "minecraft:music_discs",
@@ -20,11 +20,12 @@
     ],
     "items": [
       "minecraft:redstone_block",
+	  "minecraft:rotten_flesh",
+	  "minecraft:carved_pumpkin",
 	  "minecraft:glass_bottle",
 	  "minecraft:lantern",
 	  "minecraft:arrow",
 	  "minecraft:spectral_arrow",
-      "minecraft:bamboo",
       "minecraft:bamboo",
       "minecraft:clay",
       "minecraft:bone_block",
@@ -166,6 +167,7 @@
       "minecraft:flower_banner_pattern",
       "minecraft:loom",
       "minecraft:water_bucket",
+	  "minecraft:bucket",
       "minecraft:milk_bucket",
       "minecraft:spire_armor_trim_smithing_template",
       "minecraft:host_armor_trim_smithing_template",
@@ -198,7 +200,13 @@
 	  "minecraft:slowness",
 	  "minecraft:slow_falling",
 	  "minecraft:weakness",
-	  "minecraft:absorption"
+	  "minecraft:absorption",
+	  "minecraft:nausea"
+	],
+	"fluids": [
+	  "minecraft:water",
+	  "minecraft:milk",
+	  "minecraft:lava"
 	]
   }
 }

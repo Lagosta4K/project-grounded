@@ -1,0 +1,29 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"result": {
+		"item": "moreburners:electric_burner",
+		"count": 1
+	},
+	"pattern": [
+		"EDE",
+		"CBC",
+		"ACA"
+	],
+	"key": {
+		"A": {
+			"item": "immersiveengineering:coil_hv"
+		},
+		"B": {
+			"item": "immersiveengineering:capacitor_mv"
+		},
+		"C": {
+			"tag": "forge:sheets/steel"
+		},
+		"D": {
+			"item": "immersiveengineering:furnace_heater"
+		},
+		"E": {
+			"item": "immersiveengineering:wirecoil_steel"
+		}
+	}
+}

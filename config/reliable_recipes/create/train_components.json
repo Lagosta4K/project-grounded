@@ -1,0 +1,118 @@
+[
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_caboosestyle"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:double_sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_long"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:double_sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_coalburner"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:double_sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_oilburner"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:double_sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_streamlined"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "tfc:anvil",
+    "input": {
+      "tag": "forge:double_sheets/cast_iron"
+    },
+    "result": {
+      "item": "railways:smokestack_woodburner"
+    },
+    "tier": 3,
+    "rules": [
+      "hit_last",
+      "hit_second_last",
+      "hit_third_last"
+    ],
+    "apply_forging_bonus": false
+  },
+  {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "   ",
+      "ABA",
+      "   "
+    ],
+    "key": {
+      "A": {
+        "item": "forge:sheets/wrought_iron"
+      },
+      "B": {
+        "item": "create:propeller"
+      }
+    },
+    "result": {
+      "item": "railways:smokestack_diesel",
+      "count": 2
+    }
+  }
+]

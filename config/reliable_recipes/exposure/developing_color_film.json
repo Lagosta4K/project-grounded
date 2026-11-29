@@ -1,0 +1,20 @@
+{
+  "type": "exposure:film_developing",
+  "film": {
+    "tag": "exposure:color_film_rolls"
+  },
+  "ingredients": [
+    [
+      {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "tfc:vinegar",
+        "amount": 200
+      }
+    }
+   ]
+  ],
+  "result": {
+    "item": "exposure:developed_color_film"
+  }
+}

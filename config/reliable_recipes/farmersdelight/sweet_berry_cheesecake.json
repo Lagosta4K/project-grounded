@@ -1,7 +1,7 @@
 {
   "type": "farmersdelight:cooking",
   "container": {
-    "item": "minecraft:glass_bottle"
+    "item": "farmersdelight:pie_crust"
   },
   "cookingtime": 1200,
   "experience": 2.0,
@@ -9,35 +9,35 @@
     {
       "type": "tfc:not_rotten",
       "ingredient": {
-        "item": "tfc:food/melon_slice"
+        "tag": "survivorsdelight:fruit_for_cheesecake"
       }
     },
     {
       "type": "tfc:not_rotten",
       "ingredient": {
-        "item": "tfc:food/melon_slice"
+        "tag": "survivorsdelight:fruit_for_cheesecake"
       }
     },
     {
       "type": "tfc:not_rotten",
       "ingredient": {
-        "item": "tfc:food/melon_slice"
+        "tag": "survivorsdelight:fruit_for_cheesecake"
       }
     },
     {
       "type": "tfc:not_rotten",
       "ingredient": {
-        "item": "tfc:food/melon_slice"
+        "tag": "survivorsdelight:cheese_for_cheesecake"
       }
     },
     {
-      "type": "tfc:not_rotten",
-      "ingredient": {
-        "item": "tfc:food/lemon"
-      }
+      "tag": "tfc:sweetener"
+    },
+	{
+      "tag": "tfc:sweetener"
     }
   ],
   "result": {
-    "item": "farmersdelight:melon_juice"
+    "item": "farmersdelight:sweet_berry_cheesecake"
   }
 }
