@@ -1,0 +1,4073 @@
+[
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "create:metal_girder"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_monorail"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_monorail"
+          },
+          {
+            "item": "create:metal_bracket"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_monorail"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_monorail"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_monorail"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_monorail"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/acacia_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_acacia"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_acacia"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_acacia"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_acacia_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          },
+          {
+            "item": "tfc:wood/planks/acacia_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_acacia_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/acacia_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_acacia_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_acacia_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_acacia_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/ash_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_ash"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_ash"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_ash"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_ash_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          },
+          {
+            "item": "tfc:wood/planks/ash_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_ash_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/ash_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_ash_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_ash_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_ash_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/aspen_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_aspen"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_aspen"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_aspen"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_aspen_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          },
+          {
+            "item": "tfc:wood/planks/aspen_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_aspen_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/aspen_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_aspen_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_aspen_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_aspen_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/birch_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_birch"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_birch"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_birch"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_birch_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          },
+          {
+            "item": "tfc:wood/planks/birch_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_birch_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/birch_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_birch_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_birch_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_birch_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/blackwood_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_blackwood"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_blackwood"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_blackwood"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_blackwood_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          },
+          {
+            "item": "tfc:wood/planks/blackwood_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_blackwood_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/blackwood_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_blackwood_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_blackwood_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_blackwood_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/chestnut_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_chestnut"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_chestnut"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_chestnut"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_chestnut_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          },
+          {
+            "item": "tfc:wood/planks/chestnut_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_chestnut_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/chestnut_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_chestnut_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_chestnut_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_chestnut_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/douglas_fir_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_douglas_fir"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_douglas_fir"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_douglas_fir"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_douglas_fir_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          },
+          {
+            "item": "tfc:wood/planks/douglas_fir_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_douglas_fir_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/douglas_fir_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_douglas_fir_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_douglas_fir_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/hickory_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_hickory"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_hickory"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_hickory"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_hickory_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          },
+          {
+            "item": "tfc:wood/planks/hickory_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_hickory_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/hickory_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_hickory_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_hickory_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_hickory_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/kapok_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_kapok"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_kapok"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_kapok"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_kapok_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          },
+          {
+            "item": "tfc:wood/planks/kapok_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_kapok_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/kapok_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_kapok_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_kapok_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_kapok_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/mangrove_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_mangrove"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_mangrove"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_mangrove"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_mangrove_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          },
+          {
+            "item": "tfc:wood/planks/mangrove_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_mangrove_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/mangrove_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_mangrove_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_mangrove_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_mangrove_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/maple_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_maple"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_maple"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_maple"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_maple_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          },
+          {
+            "item": "tfc:wood/planks/maple_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_maple_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/maple_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_maple_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_maple_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_maple_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/oak_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_oak"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_oak"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_oak"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_oak_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          },
+          {
+            "item": "tfc:wood/planks/oak_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_oak_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/oak_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_oak_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_oak_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_oak_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/palm_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_palm"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_palm"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_palm"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_palm_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          },
+          {
+            "item": "tfc:wood/planks/palm_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_palm_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/palm_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_palm_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_palm_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_palm_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/pine_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_pine"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_pine"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_pine"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_pine_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          },
+          {
+            "item": "tfc:wood/planks/pine_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_pine_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/pine_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_pine_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_pine_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_pine_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/rosewood_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_rosewood"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_rosewood"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_rosewood"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_rosewood_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          },
+          {
+            "item": "tfc:wood/planks/rosewood_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_rosewood_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/rosewood_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_rosewood_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_rosewood_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_rosewood_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/sequoia_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_sequoia"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sequoia"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_sequoia"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_sequoia_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          },
+          {
+            "item": "tfc:wood/planks/sequoia_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sequoia_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/sequoia_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_sequoia_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sequoia_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sequoia_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/spruce_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_spruce"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_spruce"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_spruce"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_spruce_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          },
+          {
+            "item": "tfc:wood/planks/spruce_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_spruce_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/spruce_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_spruce_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_spruce_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_spruce_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/sycamore_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_sycamore"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sycamore"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_sycamore"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_sycamore_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          },
+          {
+            "item": "tfc:wood/planks/sycamore_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sycamore_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/sycamore_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_sycamore_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_sycamore_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_sycamore_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/white_cedar_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_white_cedar"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_white_cedar"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_white_cedar"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_white_cedar_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          },
+          {
+            "item": "tfc:wood/planks/white_cedar_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_white_cedar_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/white_cedar_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_white_cedar_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_white_cedar_narrow"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/willow_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_willow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_willow"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "railways:track_tfc_willow"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 16,
+        "item": "railways:track_tfc_willow_wide"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          },
+          {
+            "item": "tfc:wood/planks/willow_slab"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_wide"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_willow_wide"
+    }
+  },
+  
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "tfc:wood/planks/willow_slab"
+    },
+    "loops": 1,
+    "results": [
+      {
+        "count": 32,
+        "item": "railways:track_tfc_willow_narrow"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          },
+          {
+            "tag": "forge:rods/steel"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ]
+      },
+	  {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ],
+        "results": [
+          {
+            "item": "railways:track_incomplete_tfc_willow_narrow"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "railways:track_incomplete_tfc_willow_narrow"
+    }
+  }
+]

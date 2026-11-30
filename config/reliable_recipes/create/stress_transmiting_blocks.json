@@ -1,0 +1,295 @@
+[
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:transmitter"
+      },
+      {
+        "item": "create:shaft"
+      }
+    ],
+    "result": {
+      "item": "create:clutch",
+      "count": 1
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:transmitter"
+      },
+      {
+        "item": "create:cogwheel"
+      }
+    ],
+    "result": {
+      "item": "create:gearshift"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {
+        "item": "create:shaft"
+      },
+      "B": {
+        "item": "create:andesite_casing"
+      }
+    },
+    "result": {
+      "item": "create_connected:cross_connector"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:shaft"
+      },
+      {
+        "item": "create_connected:control_chip"
+      },
+      {
+        "item": "create:stressometer"
+      }
+    ],
+    "result": {
+      "item": "create_connected:overstress_clutch"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:shaft"
+      },
+      {
+        "item": "create_connected:control_chip"
+      },
+      {
+        "item": "create:speedometer"
+      }
+    ],
+    "result": {
+      "item": "create_connected:centrifugal_clutch"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:shaft"
+      },
+      {
+        "item": "create_connected:control_chip"
+      },
+      {
+        "item": "create:electron_tube"
+      }
+    ],
+    "result": {
+      "item": "create_connected:freewheel_clutch"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "item": "create:shaft"
+      },
+      {
+        "item": "create:transmitter"
+      },
+      {
+        "tag": "forge:smooth_stone"
+      }
+    ],
+    "result": {
+      "item": "create_connected:brake"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " B ",
+      "CAC",
+      " B "
+    ],
+    "key": {
+      "A": {
+        "item": "create_connected:overstress_clutch"
+      },
+      "B": {
+        "item": "create:brass_casing"
+      },
+      "C": {
+        "item": "create:shaft"
+      }
+    },
+    "result": {
+      "item": "create_connected:kinetic_bridge"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " C ",
+      "EAD",
+      " B "
+    ],
+    "key": {
+      "A": {
+        "item": "create:brass_casing"
+      },
+      "B": {
+        "item": "create:precision_mechanism"
+      },
+      "C": {
+        "item": "create_connected:control_chip"
+      },
+      "D": {
+        "item": "create:transmitter"
+      },
+      "E": {
+        "item": "create:shaft"
+      }
+    },
+    "result": {
+      "item": "create_connected:kinetic_battery"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "tag": "tfc:axles"
+      },
+      {
+        "tag": "forge:sheets/cast_iron"
+      }
+    ],
+    "result": {
+      "item": "create:shaft"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:shaft"
+      },
+      {
+        "tag": "tfc:lumber"
+      }
+    ],
+    "result": {
+      "item": "create:cogwheel"
+    }
+  },
+  {
+    "type": "create:deploying",
+    "ingredients": [
+      {
+        "item": "create:shaft"
+      },
+      {
+        "tag": "tfc:lumber"
+      }
+    ],
+    "results": [
+      {
+        "item": "create:cogwheel"
+      }
+    ]
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:cogwheel"
+      },
+      {
+        "tag": "tfc:lumber"
+      }
+    ],
+    "result": {
+      "item": "create:large_cogwheel"
+    }
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:shaft"
+      },
+      {
+        "tag": "tfc:lumber"
+      },
+      {
+        "tag": "tfc:lumber"
+      }
+    ],
+    "result": {
+      "item": "create:large_cogwheel"
+    }
+  },
+  {
+    "type": "create:deploying",
+    "ingredients": [
+      {
+        "item": "create:cogwheel"
+      },
+      {
+        "tag": "tfc:lumber"
+      }
+    ],
+    "results": [
+      {
+        "item": "create:large_cogwheel"
+      }
+    ]
+  },
+  {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create:andesite_casing"
+      },
+      {
+        "tag": "forge:rods/cast_iron"
+      },
+      {
+        "tag": "forge:rods/cast_iron"
+      }
+    ],
+    "result": {
+      "item": "create:encased_chain_drive",
+      "count": 3
+    }
+  }
+]

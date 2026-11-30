@@ -1,8 +1,7 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"result": {
-		"item": "moreburners:electric_burner",
-		"count": 1
+		"item": "moreburners:electric_burner"
 	},
 	"pattern": [
 		"EDE",
@@ -14,7 +13,7 @@
 			"item": "immersiveengineering:coil_hv"
 		},
 		"B": {
-			"item": "immersiveengineering:capacitor_mv"
+			"item": "immersiveengineering:toolupgrade_powerpack_induction"
 		},
 		"C": {
 			"tag": "forge:sheets/steel"
