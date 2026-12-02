@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "B": {
+      "item": "create:content_observer"
+    }
+  },
+  "result": {
+    "item": "create:stockpile_switch"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:sheets/cast_iron"
+  },
+  "second_input": {
+    "item": "railways:small_buffer"
+  },
+  "tier": 1,
+  "result": {
+    "item": "railways:big_buffer"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  D",
+    "ABD",
+    "EEE"
+  ],
+  "key": {
+    "A": {
+      "item": "create:transmitter"
+    },
+    "B": {
+      "tag": "forge:sheets/brass"
+    },
+    "D": {
+      "item": "minecraft:redstone_torch"
+    },
+    "E": {
+      "tag": "forge:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "item": "create:pulse_extender"
+  }
+}

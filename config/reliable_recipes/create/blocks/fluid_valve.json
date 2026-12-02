@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "create:fluid_pipe"
+    },
+    {
+      "tag": "forge:sheets/wrought_iron"
+    }
+  ],
+  "result": {
+    "item": "create:fluid_valve"
+  }
+}

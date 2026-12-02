@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/zinc"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "count": 16,
+      "item": "copycats:copycat_wooden_button"
+    }
+  ]
+}

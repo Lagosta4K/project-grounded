@@ -1,0 +1,60 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "railways:track_tfc_willow"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "count": 16,
+      "item": "railways:track_tfc_willow_wide"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        },
+        {
+          "item": "tfc:wood/planks/willow_slab"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_willow_wide"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "railways:track_incomplete_tfc_willow_wide"
+  }
+}

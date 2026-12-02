@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "  B",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "tfc:lumber"
+    },
+    "B": {
+      "tag": "forge:rods/cast_iron"
+    }
+  },
+  "result": {
+    "item": "create:hand_crank"
+  }
+}

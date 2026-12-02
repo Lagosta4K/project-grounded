@@ -1,0 +1,20 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "tfc:wool_yarn"
+      },
+      {
+        "tag": "tfc:high_quality_cloth"
+      },
+      {
+        "tag": "tfc:knives"
+      }
+    ],
+    "result": {
+      "item": "railways:white_conductor_cap"
+    }
+  }
+}

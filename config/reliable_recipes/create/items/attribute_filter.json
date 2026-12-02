@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:rods/brass"
+    },
+    "B": {
+      "tag": "tfc:high_quality_cloth"
+    }
+  },
+  "result": {
+    "item": "create:attribute_filter",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:double_sheets/copper"
+  },
+  "result": {
+    "item": "create:copper_backtank"
+  },
+  "tier": 1,
+  "rules": [
+    "bend_last",
+    "upset_second_last",
+    "bend_third_last"
+  ],
+  "apply_forging_bonus": false
+}

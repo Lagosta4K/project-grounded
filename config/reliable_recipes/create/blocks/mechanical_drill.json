@@ -1,0 +1,23 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create:andesite_casing"
+    },
+    "B": {
+      "item": "immersiveengineering:drillhead_steel"
+    },
+    "C": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "pattern": [
+    " B ",
+    " C ",
+    " A "
+  ],
+  "result": {
+    "item": "create:mechanical_drill"
+  }
+}

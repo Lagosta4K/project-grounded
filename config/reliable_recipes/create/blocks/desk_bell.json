@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " A ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_casing"
+    },
+    "B": {
+      "tag": "forge:sheets/gold"
+    }
+  },
+  "result": {
+    "item": "create:desk_bell"
+  }
+}

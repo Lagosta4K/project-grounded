@@ -1,0 +1,26 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create:item_vault"
+    },
+    "B": {
+      "tag": "forge:sheets/steel"
+    },
+    "C": {
+      "item": "immersiveengineering:component_electronic_adv"
+    },
+    "D": {
+      "item": "create_connected:control_chip"
+    }
+  },
+  "pattern": [
+    " D ",
+    "CAC",
+    " B "
+  ],
+  "result": {
+    "item": "create:package_frogport"
+  }
+}

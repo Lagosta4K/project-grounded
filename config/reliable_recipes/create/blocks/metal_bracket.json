@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "BCB",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "tfc:metal/rod/cast_iron"
+    },
+    "B": {
+      "tag": "forge:ingots/cast_iron"
+    },
+    "C": {
+      "tag": "forge:ingots/wrought_iron"
+    }
+  },
+  "result": {
+    "item": "create:metal_bracket",
+    "count": 16
+  }
+}

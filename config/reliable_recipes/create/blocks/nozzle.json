@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CAC",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "railways:conductor_vent"
+    },
+    "B": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "tag": "tfc:high_quality_cloth"
+    }
+  },
+  "result": {
+    "item": "create:nozzle"
+  }
+}

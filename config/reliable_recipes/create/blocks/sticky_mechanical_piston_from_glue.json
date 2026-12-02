@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "create:mechanical_piston"
+    },
+    {
+      "item": "tfc:glue"
+    }
+  ],
+  "result": {
+    "item": "create:sticky_mechanical_piston"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "B": {
+      "item": "create:cogwheel"
+    },
+    "C": {
+      "tag": "tfc:rock/smooth"
+    }
+  },
+  "result": {
+    "item": "create:millstone"
+  }
+}

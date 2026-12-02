@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "EEE"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:lever"
+    },
+    "D": {
+      "item": "minecraft:redstone_torch"
+    },
+    "E": {
+      "tag": "forge:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "item": "create:powered_toggle_latch"
+  }
+}

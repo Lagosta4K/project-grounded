@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "railways:link_and_pin_linkless"
+  },
+  "second_input": {
+    "item": "tfc:metal/chain/wrought_iron"
+  },
+  "tier": 1,
+  "result": {
+    "item": "railways:link_and_pin"
+  }
+}

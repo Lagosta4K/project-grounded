@@ -1,0 +1,20 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "railways:copycat_headstock"
+      },
+      {
+        "item": "railways:small_buffer"
+      },
+      {
+        "tag": "tfc:hammers"
+      }
+    ],
+    "result": {
+      "item": "railways:copycat_headstock_buffer"
+    }
+  }
+}

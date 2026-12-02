@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:ingots/cast_iron"
+  },
+  "result": {
+    "item": "create:item_hatch"
+  },
+  "tier": 3,
+  "rules": [
+    "hit_last",
+    "hit_last",
+    "hit_third_last"
+  ],
+  "apply_forging_bonus": false
+}

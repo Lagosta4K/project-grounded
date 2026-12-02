@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "create:copper_diving_helmet"
+  },
+  "second_input": {
+    "tag": "forge:sheets/black_steel"
+  },
+  "tier": 1,
+  "result": {
+    "item": "create:netherite_diving_helmet"
+  }
+}

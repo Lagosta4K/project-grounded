@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "item": "create:white_seat"
+    }
+  },
+  "input_fluid": {
+    "ingredient": "tfc:yellow_dye",
+    "amount": 25
+  },
+  "output_item": {
+    "item": "create:yellow_seat"
+  },
+  "duration": 1000
+}

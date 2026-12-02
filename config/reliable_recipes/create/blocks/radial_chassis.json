@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BAB",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:logs"
+    },
+    "B": {
+      "tag": "forge:sheets/cast_iron"
+    }
+  },
+  "result": {
+    "item": "create:radial_chassis",
+    "count": 6
+  }
+}

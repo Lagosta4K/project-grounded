@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "create:depot"
+    },
+    {
+      "tag": "forge:sheets/brass"
+    },
+    {
+      "item": "immersiveengineering:component_iron"
+    }
+  ],
+  "result": {
+    "item": "create:weighted_ejector"
+  }
+}

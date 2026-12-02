@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/copper"
+    },
+    "B": {
+      "tag": "tfc:brass_mechanisms"
+    }
+  },
+  "result": {
+    "item": "create:copper_valve_handle",
+    "count": 4
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "tag": "forge:sheets/steel"
+    },
+    "B": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "D": {
+      "tag": "forge:smooth_stone"
+    }
+  },
+  "pattern": [
+    " AAA ",
+    "ADCDA",
+    "ACBCA",
+    "ADCDA",
+    " AAA "
+  ],
+  "result": {
+    "item": "create:crushing_wheel",
+    "count": 2
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "tfc:wood/planks/hickory_slab"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "count": 16,
+      "item": "railways:track_tfc_hickory"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        },
+        {
+          "tag": "forge:rods/steel"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        },
+        {
+          "tag": "forge:rods/steel"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_hickory"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "railways:track_incomplete_tfc_hickory"
+  }
+}

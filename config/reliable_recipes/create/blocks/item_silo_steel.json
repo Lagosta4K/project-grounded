@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/steel"
+    },
+    "B": {
+      "tag": "tfcbarrels:barrels"
+    }
+  },
+  "result": {
+    "item": "create_connected:item_silo",
+    "count": 8
+  }
+}

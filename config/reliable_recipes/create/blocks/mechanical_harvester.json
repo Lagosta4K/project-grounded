@@ -1,0 +1,23 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create:andesite_casing"
+    },
+    "B": {
+      "item": "immersiveengineering:sawblade"
+    },
+    "C": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "pattern": [
+    "   ",
+    "BCB",
+    " A "
+  ],
+  "result": {
+    "item": "create:mechanical_harvester"
+  }
+}

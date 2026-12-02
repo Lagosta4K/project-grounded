@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "tfc:axles"
+    },
+    {
+      "tag": "forge:sheets/cast_iron"
+    }
+  ],
+  "result": {
+    "item": "create:shaft",
+    "count": 16
+  }
+}

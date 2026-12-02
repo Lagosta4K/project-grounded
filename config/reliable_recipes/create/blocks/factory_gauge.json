@@ -1,0 +1,19 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create_connected:control_chip"
+    },
+    "B": {
+      "item": "create:stock_link"
+    }
+  },
+  "pattern": [
+    "AB "
+  ],
+  "result": {
+    "item": "create:factory_gauge",
+    "count": 8
+  }
+}

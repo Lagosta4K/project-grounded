@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AB ",
+    "BA ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "tfc:glue"
+    },
+    "B": {
+      "tag": "forge:rods/wrought_iron"
+    }
+  },
+  "result": {
+    "item": "create:super_glue"
+  }
+}

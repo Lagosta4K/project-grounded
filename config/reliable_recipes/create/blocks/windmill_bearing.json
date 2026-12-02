@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "DBD",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "B": {
+      "tag": "tfc:rock/smooth"
+    },
+    "C": {
+      "item": "create:shaft"
+    },
+    "D": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "result": {
+    "item": "create:windmill_bearing"
+  }
+}

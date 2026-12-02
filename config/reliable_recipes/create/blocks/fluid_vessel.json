@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/copper"
+    },
+    "B": {
+      "tag": "tfc:barrels"
+    }
+  },
+  "result": {
+    "item": "create_connected:fluid_vessel",
+    "count": 4
+  }
+}

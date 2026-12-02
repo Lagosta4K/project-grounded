@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:double_sheets/black_steel"
+  },
+  "second_input": {
+    "item": "create:copper_backtank"
+  },
+  "tier": 1,
+  "result": {
+    "item": "create:netherite_backtank"
+  }
+}

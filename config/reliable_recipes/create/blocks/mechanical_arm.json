@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "tag": "forge:sheets/steel"
+    },
+    "B": {
+      "item": "create:brass_hand"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "item": "create_connected:control_chip"
+    },
+    "E": {
+      "item": "create:brass_casing"
+    }
+  },
+  "pattern": [
+    "AAB",
+    "AD ",
+    "CE "
+  ],
+  "result": {
+    "item": "create:mechanical_arm"
+  }
+}

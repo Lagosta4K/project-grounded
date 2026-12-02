@@ -1,0 +1,26 @@
+{
+  "type": "tfc:damage_inputs_shaped_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "CA ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {
+        "tag": "forge:sheets/copper"
+      },
+      "B": {
+        "tag": "forge:stripped_logs"
+      },
+      "C": {
+        "tag": "tfc:hammers"
+      }
+    },
+    "result": {
+      "item": "create:copper_casing",
+      "count": 16
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BAB",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "tfc:crucible"
+    },
+    "B": {
+      "tag": "forge:sheets/steel"
+    }
+  },
+  "result": {
+    "item": "create:basin"
+  }
+}

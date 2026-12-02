@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA ",
+    "BB ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/cast_iron"
+    },
+    "B": {
+      "tag": "forge:leather"
+    }
+  },
+  "result": {
+    "item": "create:andesite_tunnel",
+    "count": 4
+  }
+}

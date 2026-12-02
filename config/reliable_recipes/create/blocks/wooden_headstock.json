@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "tfc:lumber"
+    }
+  },
+  "result": {
+    "item": "railways:wooden_headstock"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AC ",
+    "ABD",
+    "EEE"
+  ],
+  "key": {
+    "A": {
+      "item": "create:electron_tube"
+    },
+    "B": {
+      "tag": "forge:sheets/brass"
+    },
+    "C": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "D": {
+      "item": "minecraft:redstone_torch"
+    },
+    "E": {
+      "tag": "forge:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "item": "create_connected:sequenced_pulse_generator"
+  }
+}

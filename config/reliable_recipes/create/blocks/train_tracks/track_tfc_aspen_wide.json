@@ -1,0 +1,60 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "railways:track_tfc_aspen"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "count": 16,
+      "item": "railways:track_tfc_aspen_wide"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        },
+        {
+          "item": "tfc:wood/planks/aspen_slab"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        }
+      ],
+      "results": [
+        {
+          "item": "railways:track_incomplete_tfc_aspen_wide"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "railways:track_incomplete_tfc_aspen_wide"
+  }
+}

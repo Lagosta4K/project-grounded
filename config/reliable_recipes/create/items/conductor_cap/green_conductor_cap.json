@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "item": "railways:white_conductor_cap"
+    }
+  },
+  "input_fluid": {
+    "ingredient": "tfc:green_dye",
+    "amount": 25
+  },
+  "output_item": {
+    "item": "railways:green_conductor_cap"
+  },
+  "duration": 1000
+}

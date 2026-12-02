@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " B ",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:ingots/cast_iron"
+    },
+    "B": {
+      "tag": "tfcbarrels:barrels"
+    }
+  },
+  "result": {
+    "item": "create:white_postbox"
+  }
+}

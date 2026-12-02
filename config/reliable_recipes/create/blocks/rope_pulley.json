@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    " B ",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/steel"
+    },
+    "B": {
+      "item": "firmaciv:rope_coil"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "D": {
+      "item": "immersiveengineering:component_iron"
+    }
+  },
+  "result": {
+    "item": "create:rope_pulley"
+  }
+}

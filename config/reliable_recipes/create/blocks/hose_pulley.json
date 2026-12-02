@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    " B ",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/copper"
+    },
+    "B": {
+      "item": "firmaciv:rope_coil"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "D": {
+      "item": "immersiveengineering:component_iron"
+    }
+  },
+  "result": {
+    "item": "create:hose_pulley"
+  }
+}

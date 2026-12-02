@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/wrought_iron"
+    },
+    "B": {
+      "item": "create:propeller"
+    }
+  },
+  "result": {
+    "item": "railways:smokestack_diesel"
+  }
+}

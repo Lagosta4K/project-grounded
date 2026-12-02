@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " BD",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "B": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "item": "create:brass_hand"
+    },
+    "D": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "item": "create:deployer"
+  }
+}

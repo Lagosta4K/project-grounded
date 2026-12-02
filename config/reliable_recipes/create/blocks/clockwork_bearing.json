@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "DBD",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "C": {
+      "item": "minecraft:daylight_detector"
+    },
+    "D": {
+      "item": "immersiveengineering:component_iron"
+    }
+  },
+  "result": {
+    "item": "create:clockwork_bearing"
+  }
+}

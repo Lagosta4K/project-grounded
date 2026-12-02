@@ -1,0 +1,178 @@
+[
+  {
+    "type": "immersiveengineering:blueprint",
+    "category": "components",
+    "inputs": [
+      {
+        "base_ingredient": {
+          "tag": "forge:sheets/wrought_iron"
+        },
+        "count": 2
+      },
+      {
+        "tag": "tfc:brass_mechanisms"
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:component_iron"
+    }
+  },
+  {
+    "type": "immersiveengineering:blueprint",
+    "category": "components",
+    "inputs": [
+      {
+        "base_ingredient": {
+          "tag": "forge:sheets/steel"
+        },
+        "count": 2
+      },
+      {
+        "tag": "tfc:brass_mechanisms"
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "tag": "forge:sheets/constantan"
+    },
+    "loops": 2,
+    "results": [
+      {
+        "item": "immersiveengineering:component_electronic"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "create:electron_tube"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "immersiveengineering:wirecoil_copper"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "create:transmitter"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "kubejs:incomplete_electronic_component"
+    }
+  },
+  {
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "loops": 2,
+    "results": [
+      {
+        "item": "immersiveengineering:component_electronic_adv"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          },
+          {
+            "item": "create:electron_tube"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          },
+          {
+            "item": "immersiveengineering:wirecoil_electrum"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      },
+      {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "kubejs:incomplete_electronic_component_adv"
+    }
+  }
+]

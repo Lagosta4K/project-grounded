@@ -1,0 +1,26 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create:precision_mechanism"
+    },
+    "B": {
+      "item": "create:railway_casing"
+    },
+    "C": {
+      "item": "create:linked_controller"
+    },
+    "D": {
+      "item": "immersiveengineering:component_electronic"
+    }
+  },
+  "pattern": [
+    " C ",
+    "DBD",
+    " A "
+  ],
+  "result": {
+    "item": "create:controls"
+  }
+}

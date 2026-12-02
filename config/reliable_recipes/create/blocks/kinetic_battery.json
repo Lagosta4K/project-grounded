@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "create:brass_casing"
+    },
+    "B": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "D": {
+      "item": "create:transmitter"
+    },
+    "E": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "DB ",
+    "EAE",
+    " BC"
+  ],
+  "result": {
+    "item": "create_connected:kinetic_battery"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C  ",
+    "AA ",
+    "BB "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:sheets/brass"
+    },
+    "B": {
+      "tag": "forge:leather"
+    },
+    "C": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "item": "create:brass_tunnel",
+    "count": 4
+  }
+}

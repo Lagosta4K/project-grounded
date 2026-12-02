@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:double_sheets/steel"
+  },
+  "result": {
+    "item": "create:packager"
+  },
+  "tier": 3,
+  "rules": [
+    "hit_last",
+    "hit_last",
+    "hit_third_last"
+  ],
+  "apply_forging_bonus": false
+}

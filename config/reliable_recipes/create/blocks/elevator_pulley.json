@@ -1,0 +1,26 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "tag": "forge:sheets/brass"
+    },
+    "B": {
+      "item": "firmaciv:rope_coil"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "D": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "pattern": [
+    "DCD",
+    " B ",
+    " A "
+  ],
+  "result": {
+    "item": "create:elevator_pulley"
+  }
+}

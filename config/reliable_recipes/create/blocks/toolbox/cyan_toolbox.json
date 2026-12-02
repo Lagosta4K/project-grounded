@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "item": "create:brown_toolbox"
+    }
+  },
+  "input_fluid": {
+    "ingredient": "tfc:cyan_dye",
+    "amount": 25
+  },
+  "output_item": {
+    "item": "create:cyan_toolbox"
+  },
+  "duration": 1000
+}

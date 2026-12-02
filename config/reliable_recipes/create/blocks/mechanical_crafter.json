@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "DBD",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "tag": "tfc:workbenches"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "result": {
+    "item": "create:mechanical_crafter",
+    "count": 3
+  }
+}

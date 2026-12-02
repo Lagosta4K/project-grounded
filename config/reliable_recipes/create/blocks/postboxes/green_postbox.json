@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "item": "create:white_postbox"
+    }
+  },
+  "input_fluid": {
+    "ingredient": "tfc:green_dye",
+    "amount": 25
+  },
+  "output_item": {
+    "item": "create:green_postbox"
+  },
+  "duration": 1000
+}

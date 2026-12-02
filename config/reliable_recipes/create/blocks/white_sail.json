@@ -1,0 +1,26 @@
+{
+  "type": "tfc:damage_inputs_shaped_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "AB ",
+      "BC ",
+      "   "
+    ],
+    "key": {
+      "A": {
+        "tag": "tfc:high_quality_cloth"
+      },
+      "B": {
+        "tag": "tfc:lumber"
+      },
+      "C": {
+        "tag": "tfc:saws"
+      }
+    },
+    "result": {
+      "item": "create:white_sail",
+      "count": 4
+    }
+  }
+}

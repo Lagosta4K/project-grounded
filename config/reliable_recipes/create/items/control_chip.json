@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "forge:sheets/electrum"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "item": "create_connected:control_chip"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        },
+        {
+          "item": "immersiveengineering:component_electronic"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        },
+        {
+          "item": "immersiveengineering:component_electronic_adv"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        },
+        {
+          "tag": "forge:sheets/electrum"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_connected:incomplete_control_chip"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_connected:incomplete_control_chip"
+  }
+}

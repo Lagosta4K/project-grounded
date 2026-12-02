@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:ingots/copper"
+    },
+    "B": {
+      "item": "minecraft:paper"
+    },
+    "C": {
+      "tag": "tfc:lumber"
+    }
+  },
+  "result": {
+    "item": "create:clipboard",
+    "count": 4
+  }
+}

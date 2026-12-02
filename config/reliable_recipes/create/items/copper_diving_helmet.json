@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/helmet/copper"
+  },
+  "second_input": {
+    "tag": "forge:sheets/copper"
+  },
+  "tier": 1,
+  "result": {
+    "item": "create:copper_diving_helmet"
+  }
+}

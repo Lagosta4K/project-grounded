@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "B": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "tag": "forge:double_ingots/steel"
+    }
+  },
+  "result": {
+    "item": "create:mechanical_press"
+  }
+}

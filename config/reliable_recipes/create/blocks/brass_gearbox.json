@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CA ",
+    "ABA",
+    " AC"
+  ],
+  "key": {
+    "A": {
+      "item": "create:cogwheel"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "C": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "result": {
+    "item": "create_connected:brass_gearbox"
+  }
+}

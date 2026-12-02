@@ -1,0 +1,31 @@
+{
+  "type": "tfc:damage_inputs_shaped_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      " AE",
+      "CBC",
+      " D "
+    ],
+    "key": {
+      "A": {
+        "item": "create:cogwheel"
+      },
+      "B": {
+        "tag": "forge:chests/wooden"
+      },
+      "C": {
+        "tag": "forge:sheets/brass"
+      },
+      "D": {
+        "tag": "forge:leather"
+      },
+      "E": {
+        "tag": "tfc:hammers"
+      }
+    },
+    "result": {
+      "item": "create:brown_toolbox"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "railways:iron_wrapped_locometal"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "count": 1,
+      "item": "railways:iron_wrapped_locometal_smokebox"
+    }
+  ]
+}

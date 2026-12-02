@@ -1,28 +1,29 @@
 {
-	"type": "minecraft:crafting_shaped",
-	"result": {
-		"item": "moreburners:electric_burner"
-	},
-	"pattern": [
-		"EDE",
-		"CBC",
-		"ACA"
-	],
-	"key": {
-		"A": {
-			"item": "immersiveengineering:coil_hv"
-		},
-		"B": {
-			"item": "immersiveengineering:toolupgrade_powerpack_induction"
-		},
-		"C": {
-			"tag": "forge:sheets/steel"
-		},
-		"D": {
-			"item": "immersiveengineering:furnace_heater"
-		},
-		"E": {
-			"item": "immersiveengineering:wirecoil_steel"
-		}
-	}
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "item": "immersiveengineering:coil_hv"
+    },
+    "B": {
+      "item": "immersiveengineering:toolupgrade_powerpack_induction"
+    },
+    "C": {
+      "tag": "forge:sheets/steel"
+    },
+    "D": {
+      "item": "immersiveengineering:furnace_heater"
+    },
+    "E": {
+      "item": "immersiveengineering:wirecoil_steel"
+    }
+  },
+  "pattern": [
+    "EDE",
+    "CBC",
+    "ACA"
+  ],
+  "result": {
+    "item": "moreburners:electric_burner"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:blueprint",
+  "category": "components",
+  "inputs": [
+    {
+      "tag": "forge:sheets/lead"
+    },
+    {
+      "base_ingredient": {
+        "item": "create:polished_rose_quartz"
+      },
+      "count": 2
+    },
+    {
+      "base_ingredient": {
+        "item": "firmalife:reinforced_glass"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "create:electron_tube",
+    "count": 4
+  }
+}

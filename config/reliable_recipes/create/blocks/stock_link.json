@@ -1,0 +1,23 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "tag": "forge:ingots/cast_iron"
+    },
+    "B": {
+      "tag": "tfcbarrels:barrels"
+    },
+    "C": {
+      "item": "immersiveengineering:component_electronic"
+    }
+  },
+  "pattern": [
+    " C ",
+    "ABA",
+    "   "
+  ],
+  "result": {
+    "item": "create:stock_link"
+  }
+}

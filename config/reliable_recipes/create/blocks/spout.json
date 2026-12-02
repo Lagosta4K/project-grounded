@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "create:copper_casing"
+    },
+    "B": {
+      "tag": "forge:leather"
+    },
+    "C": {
+      "tag": "forge:sheets/steel"
+    }
+  },
+  "result": {
+    "item": "create:spout"
+  }
+}

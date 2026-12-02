@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "create:polished_rose_quartz"
+    },
+    "B": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "result": {
+    "item": "create:rose_quartz_lamp"
+  }
+}
