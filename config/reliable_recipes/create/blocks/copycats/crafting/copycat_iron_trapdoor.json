@@ -1,0 +1,21 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "tag": "forge:ingots/zinc"
+      },
+      {
+        "tag": "forge:iron_trapdoors"
+      },
+	  {
+		"tag": "tfc:hammers"  
+	  }
+    ],
+    "result": {
+      "item": "copycats:copycat_iron_trapdoor",
+	  "count": 8
+    }
+  }
+}

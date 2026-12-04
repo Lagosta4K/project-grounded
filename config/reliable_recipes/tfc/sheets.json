@@ -68,51 +68,12 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/black_bronze"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/black_bronze"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/bronze"
       }
     ],
     "results": [
       {
         "item": "tfc:metal/sheet/bronze"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/bronze"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/bronze"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/brass"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/brass"
       }
     ]
   },
@@ -146,51 +107,12 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/copper"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/copper"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/gold"
       }
     ],
     "results": [
       {
         "item": "tfc:metal/sheet/gold"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/gold"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/gold"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/nickel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/nickel"
       }
     ]
   },
@@ -220,19 +142,7 @@
       }
     ]
   },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/rose_gold"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/rose_gold"
-      }
-    ]
-  },
+
   {
     "type": "create:pressing",
     "ingredients": [
@@ -246,19 +156,7 @@
       }
     ]
   },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/silver"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/silver"
-      }
-    ]
-  },
+ 
   {
     "type": "create:pressing",
     "ingredients": [
@@ -272,19 +170,7 @@
       }
     ]
   },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/tin"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/tin"
-      }
-    ]
-  },
+
   {
     "type": "create:pressing",
     "ingredients": [
@@ -295,32 +181,6 @@
     "results": [
       {
         "item": "tfc:metal/sheet/zinc"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/zinc"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/zinc"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/sterling_silver"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/sterling_silver"
       }
     ]
   },
@@ -354,51 +214,12 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/wrought_iron"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/wrought_iron"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/cast_iron"
       }
     ],
     "results": [
       {
         "item": "tfc:metal/sheet/cast_iron"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/cast_iron"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/cast_iron"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/steel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/steel"
       }
     ]
   },
@@ -432,51 +253,12 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/black_steel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/black_steel"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/blue_steel"
       }
     ],
     "results": [
       {
         "item": "tfc:metal/sheet/blue_steel"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/blue_steel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/blue_steel"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/red_steel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/red_steel"
       }
     ]
   },
@@ -510,51 +292,12 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/chromium"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/chromium"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/stainless_steel"
       }
     ],
     "results": [
       {
         "item": "tfc:metal/sheet/stainless_steel"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/stainless_steel"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/stainless_steel"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/electrum"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/electrum"
       }
     ]
   },
@@ -588,32 +331,6 @@
     "type": "create:pressing",
     "ingredients": [
       {
-        "item": "tfc:metal/double_ingot/constantan"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/constantan"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/aluminium"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/aluminium"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
         "item": "tfc:metal/double_ingot/aluminium"
       }
     ],
@@ -633,32 +350,6 @@
     "results": [
       {
         "item": "tfc:metal/sheet/lead"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/lead"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/lead"
-      }
-    ]
-  },
-  {
-    "type": "create:pressing",
-    "ingredients": [
-      {
-        "item": "tfc:metal/double_ingot/uranium"
-      }
-    ],
-    "results": [
-      {
-        "item": "tfc:metal/sheet/uranium"
       }
     ]
   },

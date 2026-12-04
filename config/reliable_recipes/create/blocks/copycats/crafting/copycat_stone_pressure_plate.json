@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "copycats:copycat_wooden_pressure_plate"
+    }
+  ],
+  "result": {
+    "item": "copycats:copycat_stone_pressure_plate"
+  }
+}

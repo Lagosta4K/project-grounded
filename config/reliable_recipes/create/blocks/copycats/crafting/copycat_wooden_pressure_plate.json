@@ -1,0 +1,21 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "tag": "forge:ingots/zinc"
+      },
+      {
+        "tag": "minecraft:wooden_pressure_plates"
+      },
+	  {
+		"tag": "tfc:hammers"  
+	  }
+    ],
+    "result": {
+      "item": "copycats:copycat_wooden_pressure_plate",
+	  "count": 16
+    }
+  }
+}

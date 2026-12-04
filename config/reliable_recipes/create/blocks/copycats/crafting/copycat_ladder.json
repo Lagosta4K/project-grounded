@@ -1,0 +1,21 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "tag": "forge:ingots/zinc"
+      },
+      {
+        "item": "minecraft:ladder"
+      },
+	  {
+		"tag": "tfc:hammers"  
+	  }
+    ],
+    "result": {
+      "item": "copycats:copycat_ladder",
+	  "count": 32
+    }
+  }
+}

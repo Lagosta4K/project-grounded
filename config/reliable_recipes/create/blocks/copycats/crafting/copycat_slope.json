@@ -1,0 +1,21 @@
+{
+  "type": "tfc:damage_inputs_shapeless_crafting",
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+      {
+        "item": "create_connected:copycat_stairs"
+      },
+	  {
+        "item": "create_connected:copycat_vertical_step"
+      },
+	  {
+		"tag": "tfc:saws"  
+	  }
+    ],
+    "result": {
+      "item": "copycats:copycat_slope",
+	  "count": 2
+    }
+  }
+}
