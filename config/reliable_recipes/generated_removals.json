@@ -829,7 +829,10 @@
       "woodencog:crushing/milling_barley_grain",
       "woodencog:crushing/milling_yellow_dye",
       "woodencog:crushing/milling_maize_grain",
-      "reliable_recipes:tfc/items/sheets/bismuth_sheet"
+      "reliable_recipes:tfc/items/sheets/bismuth_sheet",
+      "woodencog:deploying/mold_to_ingot_high_carbon_black_steel",
+      "woodencog:deploying/mold_to_ingot_high_carbon_blue_steel",
+      "woodencog:deploying/mold_to_ingot_high_carbon_red_steel"
     ]
   }
 ]
