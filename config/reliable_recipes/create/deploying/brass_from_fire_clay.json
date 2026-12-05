@@ -1,0 +1,30 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "type": "tfc:heatable",
+      "max_temp": 930,
+      "ingredient": {
+        "type": "forge:nbt",
+        "item": "tfc:ceramic/fire_ingot_mold",
+        "nbt": {
+          "tank": {
+            "Amount": 100,
+            "FluidName": "tfc:metal/brass"
+          }
+        }
+      }
+    },
+    {
+      "tag": "tfc:chisels"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfc:metal/ingot/brass"
+    },
+    {
+      "item": "tfc:ceramic/fire_ingot_mold"
+    }
+  ]
+}

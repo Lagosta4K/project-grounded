@@ -1,0 +1,20 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "tfc:plant/moss"
+    }
+  ],
+  "processingTime": 400,
+  "results": [
+    {
+      "count": 2,
+      "item": "minecraft:lime_dye"
+    },
+	{
+      "count": 1,
+      "item": "minecraft:lime_dye",
+	  "chance": 0.50
+    }
+  ]
+}

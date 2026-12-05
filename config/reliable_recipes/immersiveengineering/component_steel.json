@@ -1,0 +1,18 @@
+{
+    "type": "immersiveengineering:blueprint",
+    "category": "components",
+    "inputs": [
+      {
+        "base_ingredient": {
+          "tag": "forge:sheets/steel"
+        },
+        "count": 2
+      },
+      {
+        "tag": "tfc:brass_mechanisms"
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:component_steel"
+    }
+  }

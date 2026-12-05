@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "tfc:food/dried_seaweed"
+  },
+  "result": "tfc:powder/soda_ash",
+  "count": 3
+}

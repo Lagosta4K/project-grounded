@@ -1,0 +1,31 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "type": "tfc:heatable",
+      "max_temp": 1250,
+      "ingredient": {
+        "type": "forge:nbt",
+        "item": "tfc:ceramic/ingot_mold",
+        "nbt": {
+          "tank": {
+            "Amount": 100,
+            "FluidName": "tfc_ie_addon:metal/uranium"
+          }
+        }
+      }
+    },
+    {
+      "tag": "tfc:chisels"
+    }
+  ],
+  "results": [
+    {
+      "item": "immersiveengineering:ingot_uranium"
+    },
+    {
+      "item": "tfc:ceramic/ingot_mold",
+	  "chance": 0.75
+    }
+  ]
+}

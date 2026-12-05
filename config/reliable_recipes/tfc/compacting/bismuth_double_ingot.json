@@ -1,0 +1,29 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "type": "tfc:heatable",
+      "max_temp": 270,
+      "min_temp": 210,
+      "ingredient": {
+        "item": "tfc:metal/ingot/bismuth"
+      }
+    },
+    {
+      "type": "tfc:heatable",
+      "max_temp": 270,
+      "min_temp": 210,
+      "ingredient": {
+        "item": "tfc:metal/ingot/bismuth"
+      }
+    },
+	{
+      "item": "tfc:powder/flux"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfc:metal/double_ingot/bismuth"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "tfc_ie_addon:ore/small_uraninite"
+    }
+  ],
+  "processingTime": 400,
+  "results": [
+    {
+      "count": 2,
+      "item": "tfc_ie_addon:powder/uraninite"
+    }
+  ]
+}

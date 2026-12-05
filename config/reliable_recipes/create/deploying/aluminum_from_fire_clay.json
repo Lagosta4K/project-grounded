@@ -1,0 +1,30 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "type": "tfc:heatable",
+      "max_temp": 650,
+      "ingredient": {
+        "type": "forge:nbt",
+        "item": "tfc:ceramic/fire_ingot_mold",
+        "nbt": {
+          "tank": {
+            "Amount": 100,
+            "FluidName": "tfc_ie_addon:metal/aluminum"
+          }
+        }
+      }
+    },
+    {
+      "tag": "tfc:chisels"
+    }
+  ],
+  "results": [
+    {
+      "item": "immersiveengineering:ingot_aluminum"
+    },
+    {
+      "item": "tfc:ceramic/fire_ingot_mold"
+    }
+  ]
+}

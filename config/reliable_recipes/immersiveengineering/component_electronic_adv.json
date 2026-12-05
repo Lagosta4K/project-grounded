@@ -1,0 +1,62 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "loops": 2,
+    "results": [
+      {
+        "item": "immersiveengineering:component_electronic_adv"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          },
+          {
+            "item": "create:electron_tube"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          },
+          {
+            "item": "immersiveengineering:wirecoil_electrum"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      },
+      {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component_adv"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "kubejs:incomplete_electronic_component_adv"
+    }
+  }

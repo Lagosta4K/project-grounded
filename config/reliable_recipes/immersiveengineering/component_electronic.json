@@ -1,0 +1,78 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {
+      "tag": "forge:sheets/constantan"
+    },
+    "loops": 2,
+    "results": [
+      {
+        "item": "immersiveengineering:component_electronic"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "create:electron_tube"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "immersiveengineering:wirecoil_copper"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          },
+          {
+            "item": "create:transmitter"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      },
+      {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:incomplete_electronic_component"
+          }
+        ]
+      }
+    ],
+    "transitionalItem": {
+      "item": "kubejs:incomplete_electronic_component"
+    }
+  }
