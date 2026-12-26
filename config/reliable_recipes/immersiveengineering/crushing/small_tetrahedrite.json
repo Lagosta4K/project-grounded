@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/tetrahedrite",
+    "count": 6
+  },
+  "input": {
+    "item": "tfc:ore/small_tetrahedrite"
+  },
+  "energy": 3000
+}

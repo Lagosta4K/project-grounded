@@ -3,19 +3,19 @@
   "acceptMirrored": false,
   "key": {
     "A": {
-      "item": "immersiveengineering:coil_hv"
+      "item": "immersiveengineering:coil_mv"
     },
     "B": {
       "item": "immersiveengineering:toolupgrade_powerpack_induction"
     },
     "C": {
-      "tag": "forge:sheets/steel"
+      "tag": "forge:sheets/black_steel"
     },
     "D": {
       "item": "immersiveengineering:furnace_heater"
     },
     "E": {
-      "item": "immersiveengineering:wirecoil_steel"
+      "item": "immersiveengineering:wirecoil_electrum_ins"
     }
   },
   "pattern": [

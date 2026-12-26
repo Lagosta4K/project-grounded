@@ -1,0 +1,19 @@
+{
+    "type": "immersiveengineering:blueprint",
+    "category": "components",
+    "inputs": [
+	  {
+        "base_ingredient": {
+          "item": "immersiveengineering:plate_duroplast"
+        },
+        "count": 1
+      },
+	  {
+        "tag": "forge:sheets/electrum"
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:circuit_board",
+	  "count": 1
+    }
+  }

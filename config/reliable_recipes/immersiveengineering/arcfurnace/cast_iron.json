@@ -1,0 +1,21 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+  ],
+  "energy": 51200,
+  "input": {
+    "base_ingredient": {
+      "item": "kubejs:iron_blend"
+    },
+    "count": 20
+  },
+  "results": [
+    {
+      "item": "tfc:metal/ingot/cast_iron"
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 200
+}

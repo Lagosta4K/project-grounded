@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/magnetite",
+    "count": 9
+  },
+  "input": {
+    "item": "tfc:ore/poor_magnetite"
+  },
+  "energy": 3000
+}

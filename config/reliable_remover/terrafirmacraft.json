@@ -1,0 +1,31 @@
+{
+  "action": "remove",
+  "items": [
+    "tfc:powder/coke",
+    "tfcthermaldeposits:mineral/salt",
+    "tfcthermaldeposits:mineral/saltpeter",
+    "tfcthermaldeposits:mineral/smithsonite",
+    "tfcthermaldeposits:mineral/powder/smithsonite",
+    "tfcthermaldeposits:mineral/greigite",
+    "tfcthermaldeposits:mineral/powder/greigite",
+    "tfcthermaldeposits:mineral/apatite",
+    "tfcthermaldeposits:mineral/powder/apatite",
+    "tfcthermaldeposits:mineral/bastnasite",
+    "tfcthermaldeposits:mineral/powder/bastnasite",
+    "tfcthermaldeposits:mineral/salmiak",
+    "tfcthermaldeposits:mineral/powder/salmiak",
+    "tfcthermaldeposits:mineral/zabuyelite",
+    "tfcthermaldeposits:mineral/powder/zabuyelite",
+    "tfcthermaldeposits:mineral/calcite",
+    "tfcthermaldeposits:mineral/magnesite",
+    "tfcthermaldeposits:mineral/powder/magnesite",
+    "tfcthermaldeposits:mineral/brimstone",
+    "tfcthermaldeposits:mineral/spherocobaltite",
+    "tfcthermaldeposits:mineral/powder/spherocobaltite",
+    "tfcthermaldeposits:mineral/alabandite",
+    "tfcthermaldeposits:mineral/powder/alabandite",
+	"tfc_ie_addon:mold_block",
+    "tfc_ie_addon:mold_sheet",
+	"tfc:sandpaper"
+  ]
+}    

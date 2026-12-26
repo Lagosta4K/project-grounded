@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.50,
+      "output": {
+        "item": "minecraft:light_gray_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:white_dye",
+    "count": 8
+  },
+  "input": {
+    "tag": "tfc:makes_white_dye"
+  },
+  "energy": 3000
+}

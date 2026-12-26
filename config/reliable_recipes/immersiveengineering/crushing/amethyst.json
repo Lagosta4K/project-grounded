@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/amethyst",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc:ore/amethyst"
+  },
+  "energy": 3000
+}

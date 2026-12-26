@@ -1,0 +1,26 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "basefluid": {
+    "count": 1000,
+    "fluid": "brewinandchewin:salty_folly"
+  },
+  "experience": 1.0,
+  "fermentingtime": 9600,
+  "ingredients": [
+    {
+      "item": "minecraft:bone"
+    },
+	{
+      "item": "minecraft:ink_sac"
+    },
+	{
+      "item": "tfc:plant/cordgrass"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1000,
+    "fluid": "brewinandchewin:withering_dross"
+  },
+  "temperature": 3
+}

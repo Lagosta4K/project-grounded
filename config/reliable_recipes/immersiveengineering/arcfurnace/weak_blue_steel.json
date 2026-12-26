@@ -1,0 +1,42 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/silver"
+      },
+	  "count": 2
+    },
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/bismuth_bronze"
+      },
+	  "count": 1
+    },
+	{
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/sterling_silver"
+      },
+	  "count": 1
+    }
+  ],
+  "energy": 204800,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:metal/ingot/black_steel"
+    },
+    "count": 5
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/weak_blue_steel"
+      },
+	  "count": 9
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 400
+}

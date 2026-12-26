@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/garnierite",
+    "count": 21
+  },
+  "input": {
+    "item": "tfc:ore/rich_garnierite"
+  },
+  "energy": 3000
+}

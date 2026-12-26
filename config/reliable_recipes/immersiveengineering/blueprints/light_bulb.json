@@ -1,0 +1,22 @@
+{
+    "type": "immersiveengineering:blueprint",
+    "category": "components",
+    "inputs": [
+      {
+        "tag": "forge:sheets/copper"
+      },
+      {
+        "tag": "forge:glass"
+      },
+	  {
+        "base_ingredient": {
+          "item": "immersiveengineering:wire_steel"
+        },
+        "count": 2
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:light_bulb",
+	  "count": 3
+    }
+  }

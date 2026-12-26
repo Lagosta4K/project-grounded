@@ -1,0 +1,30 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "type": "tfc:heatable",
+      "max_temp": 1250,
+      "ingredient": {
+        "type": "forge:nbt",
+        "item": "tfc:ceramic/fire_ingot_mold",
+        "nbt": {
+          "tank": {
+            "Amount": 100,
+            "FluidName": "firmalife:metal/chromium"
+          }
+        }
+      }
+    },
+    {
+      "tag": "tfc:chisels"
+    }
+  ],
+  "results": [
+    {
+      "item": "firmalife:metal/ingot/chromium"
+    },
+    {
+      "item": "tfc:ceramic/fire_ingot_mold"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.75,
+      "output": {
+        "item": "minecraft:green_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:lime_dye",
+    "count": 6
+  },
+  "input": {
+    "item": "minecraft:sea_pickle"
+  },
+  "energy": 3000
+}

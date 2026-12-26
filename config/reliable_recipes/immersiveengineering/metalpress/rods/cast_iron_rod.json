@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "tfc:metal/ingot/cast_iron"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "result": {
+    "item": "tfc:metal/rod/cast_iron",
+	"count": 4
+  }
+}

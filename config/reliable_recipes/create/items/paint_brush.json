@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:feathers"
+    },
+    "B": {
+      "tag": "forge:ingots/copper"
+    },
+	"C": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "railways:paint_brush"
+  }
+}

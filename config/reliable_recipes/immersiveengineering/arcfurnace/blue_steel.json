@@ -1,0 +1,36 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/black_steel"
+      },
+	  "count": 1
+    },
+	{
+      "base_ingredient": {
+        "tag": "forge:dusts/coal_coke"
+      },
+	  "count": 1
+    }
+  ],
+  "energy": 204800,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:metal/ingot/weak_blue_steel"
+    },
+    "count": 1
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/blue_steel"
+      },
+	  "count": 1
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 400
+}

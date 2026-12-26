@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.75,
+      "output": {
+        "item": "minecraft:green_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:green_dye",
+    "count": 8
+  },
+  "input": {
+    "tag": "tfc:makes_green_dye"
+  },
+  "energy": 3000
+}

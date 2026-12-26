@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc_ie_addon:powder/bauxite",
+    "count": 21
+  },
+  "input": {
+    "item": "tfc_ie_addon:ore/rich_bauxite"
+  },
+  "energy": 3000
+}

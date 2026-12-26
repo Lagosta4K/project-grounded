@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "immersiveengineering:ingot_lead"
+  },
+  "mold": "immersiveengineering:mold_wire",
+  "result": {
+    "item": "immersiveengineering:wire_lead",
+	"count": 4
+  }
+}

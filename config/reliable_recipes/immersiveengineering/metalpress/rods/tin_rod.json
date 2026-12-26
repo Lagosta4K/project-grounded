@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "tfc:metal/ingot/tin"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "result": {
+    "item": "tfc:metal/rod/tin",
+	"count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/lapis_lazuli",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc:gem/lapis_lazuli"
+  },
+  "energy": 3000
+}

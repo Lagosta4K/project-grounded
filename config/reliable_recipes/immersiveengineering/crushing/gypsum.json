@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:ore/gypsum",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc:raw/rock/limestone"
+  },
+  "energy": 3000
+}

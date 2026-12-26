@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "immersiveengineering:dust_coke",
+    "count": 12
+  },
+  "input": {
+    "item": "immersiveengineering:coal_coke"
+  },
+  "energy": 2400
+}

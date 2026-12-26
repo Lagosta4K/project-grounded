@@ -1,0 +1,15 @@
+{
+  "type": "tfc:glassworking",
+  "operations": [
+    "blow",
+    "pinch",
+    "stretch",
+    "saw"
+  ],
+  "batch": {
+    "item": "tfc:silica_glass_batch"
+  },
+  "result": {
+    "item": "railways:empty_paint_pitcher"
+  }
+}

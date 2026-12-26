@@ -1,0 +1,36 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/nickel"
+      },
+	  "count": 1
+    },
+	{
+      "base_ingredient": {
+        "item": "firmalife:metal/ingot/chromium"
+      },
+	  "count": 1
+    }
+  ],
+  "energy": 204800,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:metal/ingot/steel"
+    },
+    "count": 3
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "firmalife:metal/ingot/stainless_steel"
+      },
+	  "count": 5
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 400
+}

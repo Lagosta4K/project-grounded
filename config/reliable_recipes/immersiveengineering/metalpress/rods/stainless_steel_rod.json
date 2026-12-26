@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "firmalife:metal/ingot/stainless_steel"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "result": {
+    "item": "firmalife:metal/rod/stainless_steel",
+	"count": 4
+  }
+}

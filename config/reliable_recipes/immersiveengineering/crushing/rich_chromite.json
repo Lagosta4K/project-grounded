@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "kubejs:chromite_powder",
+    "count": 21
+  },
+  "input": {
+    "item": "firmalife:ore/rich_chromite"
+  },
+  "energy": 3000
+}

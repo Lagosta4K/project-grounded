@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/tin"
+      },
+	  "count": 1
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:metal/ingot/copper"
+    },
+    "count": 9
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/bronze"
+      },
+	  "count": 10
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 200
+}

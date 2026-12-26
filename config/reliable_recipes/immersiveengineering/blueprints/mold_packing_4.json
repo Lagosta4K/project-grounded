@@ -1,0 +1,18 @@
+{
+    "type": "immersiveengineering:blueprint",
+    "category": "molds",
+    "inputs": [
+      {
+        "base_ingredient": {
+          "tag": "forge:sheets/steel"
+        },
+        "count": 2
+      },
+      {
+        "item": "immersiveengineering:wirecutter"
+      }
+    ],
+    "result": {
+      "item": "immersiveengineering:mold_packing_4"
+    }
+  }

@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "tfc:metal/ingot/bismuth"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "result": {
+    "item": "tfc:metal/sheet/bismuth"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "basefluid": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "experience": 1.0,
+  "fermentingtime": 9600,
+  "ingredients": [
+    {
+      "tag": "tfc:foods/apples"
+    },
+	{
+      "item": "tfc:food/lemon"
+    },
+	{
+      "tag": "survivorsdelight:fruit_for_cheesecake"
+    },
+	{
+      "tag": "tfc:sweetener"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1000,
+    "fluid": "brewinandchewin:kombucha"
+  },
+  "temperature": 3
+}

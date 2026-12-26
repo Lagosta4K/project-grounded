@@ -3,16 +3,19 @@
   "category": "components",
   "inputs": [
     {
-      "item": "minecraft:lightning_rod"
+      "item": "minecraft:lightning_rod",
+	  "count": 2
     },
     {
       "tag": "forge:sheets/constantan"
     },
     {
-      "tag": "forge:dusts/redstone"
+      "item": "immersiveengineering:wirecoil_redstone",
+	  "count": 2
     }
   ],
   "result": {
-    "item": "create:transmitter"
+    "item": "create:transmitter",
+	"count": 4
   }
 }

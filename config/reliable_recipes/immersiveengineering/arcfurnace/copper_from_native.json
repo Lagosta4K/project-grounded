@@ -1,0 +1,24 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+  ],
+  "energy": 51200,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:powder/native_copper"
+    },
+    "count": 20
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/copper"
+      },
+	  "count": 1
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 200
+}

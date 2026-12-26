@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/opal",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc:ore/opal"
+  },
+  "energy": 3000
+}

@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "immersiveengineering:ingot_electrum"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "result": {
+    "item": "tfc_ie_addon:metal/sheet/electrum"
+  }
+}

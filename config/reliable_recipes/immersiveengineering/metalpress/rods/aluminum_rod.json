@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 4800,
+  "input": {
+    "item": "immersiveengineering:ingot_aluminum"
+  },
+  "mold": "immersiveengineering:mold_rod",
+  "result": {
+    "item": "immersiveengineering:stick_aluminum",
+	"count": 4
+  }
+}

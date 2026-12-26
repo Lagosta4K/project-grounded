@@ -1,0 +1,29 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "basefluid": {
+    "count": 1000,
+    "fluid": "tfc:sake"
+  },
+  "experience": 1.0,
+  "fermentingtime": 9600,
+  "ingredients": [
+    {
+      "item": "firmalife:raw_honey"
+    },
+    {
+      "item": "minecraft:lily_of_the_valley"
+    },
+    {
+      "tag": "tfc:sweetener"
+    },
+	{
+      "item": "tfc:food/taro_root"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1000,
+    "fluid": "brewinandchewin:pale_jane"
+  },
+  "temperature": 3
+}

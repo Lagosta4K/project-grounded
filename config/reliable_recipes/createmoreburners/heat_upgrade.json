@@ -1,0 +1,23 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "tag": "forge:sheets/black_steel"
+    },
+    "B": {
+      "item": "immersiveengineering:coil_mv"
+    },
+	"C": {
+      "item": "immersiveengineering:wirecoil_electrum"
+    }
+  },
+  "pattern": [
+    "CAC",
+    "ABA",
+    "CAC"
+  ],
+  "result": {
+    "item": "moreburners:heat_upgrade"
+  }
+}

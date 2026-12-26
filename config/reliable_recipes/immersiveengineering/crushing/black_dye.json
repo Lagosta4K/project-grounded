@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.50,
+      "output": {
+        "item": "minecraft:gray_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:black_dye",
+    "count": 8
+  },
+  "input": {
+    "item": "minecraft:ink_sac"
+  },
+  "energy": 3000
+}

@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/malachite",
+    "count": 15
+  },
+  "input": {
+    "item": "tfc:ore/normal_malachite"
+  },
+  "energy": 3000
+}

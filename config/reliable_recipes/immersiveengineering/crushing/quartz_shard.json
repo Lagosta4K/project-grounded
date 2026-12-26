@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.25,
+      "output": {
+        "item": "tfc:powder/sulfur"
+      }
+    }
+  ],
+  "result": {
+    "item": "tfc_ie_addon:mineral/quartz_shard",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc_ie_addon:mineral/quartz_block"
+  },
+  "energy": 3000
+}

@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/limonite",
+    "count": 21
+  },
+  "input": {
+    "item": "tfc:ore/rich_limonite"
+  },
+  "energy": 3000
+}

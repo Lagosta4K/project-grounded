@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.25,
+      "output": {
+        "item": "minecraft:light_gray_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:blue_dye",
+    "count": 6
+  },
+  "input": {
+    "item": "tfc:gem/lapis_lazuli"
+  },
+  "energy": 3000
+}

@@ -10,7 +10,7 @@
     }
   ],
   "sequence": [
-    {
+  {
       "type": "create:filling",
       "ingredients": [
         {
@@ -18,8 +18,7 @@
         },
         {
           "amount": 50,
-          "fluid": "tfc:metal/aluminum",
-          "nbt": {}
+          "fluid": "tfc_ie_addon:metal/aluminum"
         }
       ],
       "results": [

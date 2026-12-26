@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/sapphire",
+    "count": 12
+  },
+  "input": {
+    "item": "tfc:ore/sapphire"
+  },
+  "energy": 3000
+}

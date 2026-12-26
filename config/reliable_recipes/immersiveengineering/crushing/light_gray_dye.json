@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.75,
+      "output": {
+        "item": "minecraft:light_gray_dye"
+      }
+    },
+	{
+      "chance": 0.50,
+      "output": {
+        "item": "minecraft:green_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:light_gray_dye",
+    "count": 8
+  },
+  "input": {
+    "item": "tfc:plant/yucca"
+  },
+  "energy": 3000
+}

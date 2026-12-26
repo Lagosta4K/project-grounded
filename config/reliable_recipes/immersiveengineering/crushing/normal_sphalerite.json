@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/sphalerite",
+    "count": 15
+  },
+  "input": {
+    "item": "tfc:ore/normal_sphalerite"
+  },
+  "energy": 3000
+}

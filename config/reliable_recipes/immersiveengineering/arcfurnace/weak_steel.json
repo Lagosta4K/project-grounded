@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "item": "tfc:metal/ingot/black_bronze"
+    },
+    {
+      "item": "tfc:metal/ingot/nickel"
+    }
+  ],
+  "energy": 204800,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc:metal/ingot/steel"
+    },
+    "count": 2
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "tfc:metal/ingot/weak_steel"
+      },
+	  "count": 4
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 400
+}

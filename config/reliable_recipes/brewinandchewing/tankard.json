@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "tfc:lumber"
+    },
+    "B": {
+      "tag": "forge:rods/wrought_iron"
+    }
+  },
+  "pattern": [
+    "   ",
+    "AAB",
+    "AA "
+  ],
+  "result": {
+    "item": "brewinandchewin:tankard",
+	"count": 4
+  },
+  "show_notification": true
+}

@@ -1,0 +1,24 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+  ],
+  "energy": 51200,
+  "input": {
+    "base_ingredient": {
+      "item": "tfc_ie_addon:powder/uraninite"
+    },
+    "count": 20
+  },
+  "results": [
+    {
+      "base_ingredient": {
+        "item": "immersiveengineering:ingot_uranium"
+      },
+	  "count": 1
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [
+    {
+      "chance": 0.75,
+      "output": {
+        "item": "minecraft:lime_dye"
+      }
+    }
+  ],
+  "result": {
+    "item": "minecraft:lime_dye",
+    "count": 8
+  },
+  "input": {
+    "item": "tfc:plant/moss"
+  },
+  "energy": 3000
+}

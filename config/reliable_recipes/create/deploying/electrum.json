@@ -10,7 +10,7 @@
         "nbt": {
           "tank": {
             "Amount": 100,
-            "FluidName": "tfc:metal/electrum"
+            "FluidName": "tfc_ie_addon:metal/electrum"
           }
         }
       }

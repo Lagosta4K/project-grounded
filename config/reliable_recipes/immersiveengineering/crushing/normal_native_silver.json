@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "secondaries": [],
+  "result": {
+    "item": "tfc:powder/native_silver",
+    "count": 15
+  },
+  "input": {
+    "item": "tfc:ore/normal_native_silver"
+  },
+  "energy": 3000
+}
